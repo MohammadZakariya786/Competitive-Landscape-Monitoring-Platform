@@ -1,3 +1,9 @@
+## Video Link
+
+YouTube(Unlisted):https://www.youtube.com/watch?v=fPL2p9JyUAc
+
+---
+
 # Competitor Monitoring Platform
 
 A full-stack web application to monitor competitor websites and RSS feeds, detect changes, classify updates, and identify trends. This platform automatically scrapes content, processes updates, and provides meaningful insights to the user.
